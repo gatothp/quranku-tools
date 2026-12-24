@@ -1,0 +1,131 @@
+{
+  "page": 443,
+  "boxes": [
+    {
+      "id": 1,
+      "x": 136,
+      "y": 30,
+      "width": 87,
+      "height": 87,
+      "surat": 36,
+      "ayat": 41
+    },
+    {
+      "id": 2,
+      "x": 624,
+      "y": 163,
+      "width": 87,
+      "height": 87,
+      "surat": 36,
+      "ayat": 42
+    },
+    {
+      "id": 3,
+      "x": 791,
+      "y": 291,
+      "width": 87,
+      "height": 87,
+      "surat": 36,
+      "ayat": 43
+    },
+    {
+      "id": 4,
+      "x": 81,
+      "y": 294,
+      "width": 87,
+      "height": 87,
+      "surat": 36,
+      "ayat": 44
+    },
+    {
+      "id": 5,
+      "x": 1094,
+      "y": 551,
+      "width": 87,
+      "height": 87,
+      "surat": 36,
+      "ayat": 45
+    },
+    {
+      "id": 6,
+      "x": 888,
+      "y": 682,
+      "width": 87,
+      "height": 87,
+      "surat": 36,
+      "ayat": 46
+    },
+    {
+      "id": 7,
+      "x": 636,
+      "y": 943,
+      "width": 87,
+      "height": 87,
+      "surat": 36,
+      "ayat": 47
+    },
+    {
+      "id": 8,
+      "x": 900,
+      "y": 1073,
+      "width": 87,
+      "height": 87,
+      "surat": 36,
+      "ayat": 48
+    },
+    {
+      "id": 9,
+      "x": 870,
+      "y": 1203,
+      "width": 87,
+      "height": 87,
+      "surat": 36,
+      "ayat": 49
+    },
+    {
+      "id": 10,
+      "x": 915,
+      "y": 1334,
+      "width": 87,
+      "height": 87,
+      "surat": 36,
+      "ayat": 50
+    },
+    {
+      "id": 11,
+      "x": 894,
+      "y": 1464,
+      "width": 87,
+      "height": 87,
+      "surat": 36,
+      "ayat": 51
+    },
+    {
+      "id": 12,
+      "x": 445,
+      "y": 1594,
+      "width": 87,
+      "height": 87,
+      "surat": 36,
+      "ayat": 52
+    },
+    {
+      "id": 13,
+      "x": 272,
+      "y": 1725,
+      "width": 87,
+      "height": 87,
+      "surat": 36,
+      "ayat": 53
+    },
+    {
+      "id": 14,
+      "x": 0,
+      "y": 1852,
+      "width": 87,
+      "height": 87,
+      "surat": 36,
+      "ayat": 54
+    }
+  ]
+}

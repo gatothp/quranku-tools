@@ -1,0 +1,59 @@
+{
+  "page": 341,
+  "boxes": [
+    {
+      "id": 1,
+      "x": 648,
+      "y": 415,
+      "width": 90,
+      "height": 90,
+      "surat": 22,
+      "ayat": 73
+    },
+    {
+      "id": 2,
+      "x": 809,
+      "y": 545,
+      "width": 90,
+      "height": 90,
+      "surat": 22,
+      "ayat": 74
+    },
+    {
+      "id": 3,
+      "x": 318,
+      "y": 676,
+      "width": 90,
+      "height": 90,
+      "surat": 22,
+      "ayat": 75
+    },
+    {
+      "id": 5,
+      "x": 133,
+      "y": 809,
+      "width": 90,
+      "height": 90,
+      "surat": 22,
+      "ayat": 76
+    },
+    {
+      "id": 6,
+      "x": 236,
+      "y": 1067,
+      "width": 90,
+      "height": 90,
+      "surat": 22,
+      "ayat": 77
+    },
+    {
+      "id": 7,
+      "x": 0,
+      "y": 1716,
+      "width": 90,
+      "height": 90,
+      "surat": 22,
+      "ayat": 78
+    }
+  ]
+}

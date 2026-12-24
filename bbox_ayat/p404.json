@@ -1,0 +1,167 @@
+{
+  "page": 404,
+  "boxes": [
+    {
+      "id": 1,
+      "x": 0,
+      "y": 0,
+      "width": 1191,
+      "height": 124,
+      "surat": 29,
+      "ayat": 64
+    },
+    {
+      "id": 1,
+      "x": 594,
+      "y": 124,
+      "width": 588,
+      "height": 124,
+      "surat": 29,
+      "ayat": 64
+    },
+    {
+      "id": 2,
+      "x": 0,
+      "y": 124,
+      "width": 594,
+      "height": 124,
+      "surat": 29,
+      "ayat": 65
+    },
+    {
+      "id": 2,
+      "x": 0,
+      "y": 254,
+      "width": 1191,
+      "height": 124,
+      "surat": 29,
+      "ayat": 65
+    },
+    {
+      "id": 3,
+      "x": 0,
+      "y": 385,
+      "width": 1191,
+      "height": 124,
+      "surat": 29,
+      "ayat": 66
+    },
+    {
+      "id": 4,
+      "x": 0,
+      "y": 518,
+      "width": 1191,
+      "height": 124,
+      "surat": 29,
+      "ayat": 67
+    },
+    {
+      "id": 4,
+      "x": 0,
+      "y": 648,
+      "width": 1191,
+      "height": 124,
+      "surat": 29,
+      "ayat": 67
+    },
+    {
+      "id": 5,
+      "x": 0,
+      "y": 779,
+      "width": 1191,
+      "height": 124,
+      "surat": 29,
+      "ayat": 68
+    },
+    {
+      "id": 5,
+      "x": 351,
+      "y": 912,
+      "width": 833,
+      "height": 124,
+      "surat": 29,
+      "ayat": 68
+    },
+    {
+      "id": 6,
+      "x": 0,
+      "y": 912,
+      "width": 351,
+      "height": 124,
+      "surat": 29,
+      "ayat": 69
+    },
+    {
+      "id": 6,
+      "x": 0,
+      "y": 1043,
+      "width": 1191,
+      "height": 124,
+      "surat": 29,
+      "ayat": 69
+    },
+    {
+      "id": 7,
+      "x": 982,
+      "y": 1437,
+      "width": 200,
+      "height": 124,
+      "surat": 30,
+      "ayat": 1
+    },
+    {
+      "id": 8,
+      "x": 606,
+      "y": 1437,
+      "width": 369,
+      "height": 124,
+      "surat": 30,
+      "ayat": 2
+    },
+    {
+      "id": 9,
+      "x": 0,
+      "y": 1437,
+      "width": 603,
+      "height": 124,
+      "surat": 30,
+      "ayat": 3
+    },
+    {
+      "id": 9,
+      "x": 512,
+      "y": 1567,
+      "width": 670,
+      "height": 124,
+      "surat": 30,
+      "ayat": 3
+    },
+    {
+      "id": 10,
+      "x": 0,
+      "y": 1567,
+      "width": 512,
+      "height": 124,
+      "surat": 30,
+      "ayat": 4
+    },
+    {
+      "id": 10,
+      "x": 0,
+      "y": 1701,
+      "width": 1191,
+      "height": 124,
+      "surat": 30,
+      "ayat": 4
+    },
+    {
+      "id": 11,
+      "x": 0,
+      "y": 1831,
+      "width": 1191,
+      "height": 124,
+      "surat": 30,
+      "ayat": 5
+    }
+  ]
+}

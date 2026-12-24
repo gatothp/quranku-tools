@@ -1,0 +1,131 @@
+{
+  "page": 570,
+  "boxes": [
+    {
+      "id": 1,
+      "x": 172,
+      "y": 28,
+      "width": 98,
+      "height": 98,
+      "surat": 70,
+      "ayat": 41
+    },
+    {
+      "id": 2,
+      "x": 72,
+      "y": 154,
+      "width": 98,
+      "height": 98,
+      "surat": 70,
+      "ayat": 42
+    },
+    {
+      "id": 3,
+      "x": 6,
+      "y": 288,
+      "width": 98,
+      "height": 98,
+      "surat": 70,
+      "ayat": 43
+    },
+    {
+      "id": 4,
+      "x": -4,
+      "y": 415,
+      "width": 98,
+      "height": 98,
+      "surat": 70,
+      "ayat": 44
+    },
+    {
+      "id": 5,
+      "x": 869,
+      "y": 939,
+      "width": 98,
+      "height": 98,
+      "surat": 71,
+      "ayat": 1
+    },
+    {
+      "id": 6,
+      "x": 206,
+      "y": 941,
+      "width": 98,
+      "height": 98,
+      "surat": 71,
+      "ayat": 2
+    },
+    {
+      "id": 7,
+      "x": 662,
+      "y": 1069,
+      "width": 98,
+      "height": 98,
+      "surat": 71,
+      "ayat": 3
+    },
+    {
+      "id": 8,
+      "x": 1,
+      "y": 1199,
+      "width": 98,
+      "height": 98,
+      "surat": 71,
+      "ayat": 4
+    },
+    {
+      "id": 9,
+      "x": 373,
+      "y": 1329,
+      "width": 98,
+      "height": 98,
+      "surat": 71,
+      "ayat": 5
+    },
+    {
+      "id": 10,
+      "x": 985,
+      "y": 1460,
+      "width": 98,
+      "height": 98,
+      "surat": 71,
+      "ayat": 6
+    },
+    {
+      "id": 11,
+      "x": 1107,
+      "y": 1721,
+      "width": 98,
+      "height": 98,
+      "surat": 71,
+      "ayat": 7
+    },
+    {
+      "id": 12,
+      "x": 571,
+      "y": 1720,
+      "width": 98,
+      "height": 98,
+      "surat": 71,
+      "ayat": 8
+    },
+    {
+      "id": 13,
+      "x": 855,
+      "y": 1851,
+      "width": 98,
+      "height": 98,
+      "surat": 71,
+      "ayat": 9
+    },
+    {
+      "id": 14,
+      "x": -3,
+      "y": 1850,
+      "width": 98,
+      "height": 98,
+      "surat": 71,
+      "ayat": 10
+    }
+  ]
+}

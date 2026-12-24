@@ -1,0 +1,131 @@
+{
+  "page": 570,
+  "boxes": [
+    {
+      "id": 1,
+      "x": 160,
+      "y": 18,
+      "width": 87,
+      "height": 87,
+      "surat": 70,
+      "ayat": 40
+    },
+    {
+      "id": 2,
+      "x": 60,
+      "y": 142,
+      "width": 87,
+      "height": 87,
+      "surat": 70,
+      "ayat": 41
+    },
+    {
+      "id": 3,
+      "x": 0,
+      "y": 275,
+      "width": 87,
+      "height": 87,
+      "surat": 70,
+      "ayat": 42
+    },
+    {
+      "id": 4,
+      "x": 0,
+      "y": 403,
+      "width": 87,
+      "height": 87,
+      "surat": 70,
+      "ayat": 43
+    },
+    {
+      "id": 5,
+      "x": 858,
+      "y": 927,
+      "width": 87,
+      "height": 87,
+      "surat": 70,
+      "ayat": 44
+    },
+    {
+      "id": 6,
+      "x": 194,
+      "y": 930,
+      "width": 87,
+      "height": 87,
+      "surat": 71,
+      "ayat": 1
+    },
+    {
+      "id": 7,
+      "x": 651,
+      "y": 1058,
+      "width": 87,
+      "height": 87,
+      "surat": 71,
+      "ayat": 2
+    },
+    {
+      "id": 8,
+      "x": 0,
+      "y": 1188,
+      "width": 87,
+      "height": 87,
+      "surat": 71,
+      "ayat": 3
+    },
+    {
+      "id": 9,
+      "x": 363,
+      "y": 1319,
+      "width": 87,
+      "height": 87,
+      "surat": 71,
+      "ayat": 4
+    },
+    {
+      "id": 10,
+      "x": 973,
+      "y": 1449,
+      "width": 87,
+      "height": 87,
+      "surat": 71,
+      "ayat": 5
+    },
+    {
+      "id": 11,
+      "x": 1097,
+      "y": 1710,
+      "width": 87,
+      "height": 87,
+      "surat": 71,
+      "ayat": 6
+    },
+    {
+      "id": 12,
+      "x": 560,
+      "y": 1710,
+      "width": 87,
+      "height": 87,
+      "surat": 71,
+      "ayat": 7
+    },
+    {
+      "id": 13,
+      "x": 842,
+      "y": 1840,
+      "width": 87,
+      "height": 87,
+      "surat": 71,
+      "ayat": 8
+    },
+    {
+      "id": 14,
+      "x": 0,
+      "y": 1840,
+      "width": 87,
+      "height": 87,
+      "surat": 71,
+      "ayat": 9
+    }
+  ]
+}

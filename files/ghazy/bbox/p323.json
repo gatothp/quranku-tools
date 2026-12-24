@@ -1,0 +1,131 @@
+{
+  "page": 323,
+  "boxes": [
+    {
+      "id": 1,
+      "x": 933,
+      "y": 166,
+      "width": 97,
+      "height": 97,
+      "surat": 21,
+      "ayat": 11
+    },
+    {
+      "id": 2,
+      "x": -6,
+      "y": 169,
+      "width": 97,
+      "height": 97,
+      "surat": 21,
+      "ayat": 12
+    },
+    {
+      "id": 3,
+      "x": 936,
+      "y": 427,
+      "width": 97,
+      "height": 97,
+      "surat": 21,
+      "ayat": 13
+    },
+    {
+      "id": 4,
+      "x": 278,
+      "y": 427,
+      "width": 97,
+      "height": 97,
+      "surat": 21,
+      "ayat": 14
+    },
+    {
+      "id": 5,
+      "x": 218,
+      "y": 560,
+      "width": 97,
+      "height": 97,
+      "surat": 21,
+      "ayat": 15
+    },
+    {
+      "id": 6,
+      "x": 372,
+      "y": 691,
+      "width": 97,
+      "height": 97,
+      "surat": 21,
+      "ayat": 16
+    },
+    {
+      "id": 7,
+      "x": 324,
+      "y": 821,
+      "width": 97,
+      "height": 97,
+      "surat": 21,
+      "ayat": 17
+    },
+    {
+      "id": 8,
+      "x": 1106,
+      "y": 1079,
+      "width": 97,
+      "height": 97,
+      "surat": 21,
+      "ayat": 18
+    },
+    {
+      "id": 9,
+      "x": 460,
+      "y": 1209,
+      "width": 97,
+      "height": 97,
+      "surat": 21,
+      "ayat": 19
+    },
+    {
+      "id": 10,
+      "x": 888,
+      "y": 1337,
+      "width": 97,
+      "height": 97,
+      "surat": 21,
+      "ayat": 20
+    },
+    {
+      "id": 11,
+      "x": -12,
+      "y": 1337,
+      "width": 97,
+      "height": 97,
+      "surat": 21,
+      "ayat": 21
+    },
+    {
+      "id": 12,
+      "x": 852,
+      "y": 1598,
+      "width": 97,
+      "height": 97,
+      "surat": 21,
+      "ayat": 22
+    },
+    {
+      "id": 13,
+      "x": 203,
+      "y": 1598,
+      "width": 97,
+      "height": 97,
+      "surat": 21,
+      "ayat": 23
+    },
+    {
+      "id": 14,
+      "x": -6,
+      "y": 1861,
+      "width": 97,
+      "height": 97,
+      "surat": 21,
+      "ayat": 24
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "page": 316,
+  "boxes": [
+    {
+      "id": 1,
+      "x": 133,
+      "y": 36,
+      "width": 97,
+      "height": 97,
+      "surat": 20,
+      "ayat": 65
+    },
+    {
+      "id": 2,
+      "x": 991,
+      "y": 294,
+      "width": 97,
+      "height": 97,
+      "surat": 20,
+      "ayat": 66
+    },
+    {
+      "id": 3,
+      "x": 300,
+      "y": 294,
+      "width": 97,
+      "height": 97,
+      "surat": 20,
+      "ayat": 67
+    },
+    {
+      "id": 4,
+      "x": 879,
+      "y": 427,
+      "width": 97,
+      "height": 97,
+      "surat": 20,
+      "ayat": 68
+    },
+    {
+      "id": 5,
+      "x": 357,
+      "y": 554,
+      "width": 97,
+      "height": 97,
+      "surat": 20,
+      "ayat": 69
+    },
+    {
+      "id": 6,
+      "x": 521,
+      "y": 685,
+      "width": 97,
+      "height": 97,
+      "surat": 20,
+      "ayat": 70
+    },
+    {
+      "id": 7,
+      "x": 661,
+      "y": 1076,
+      "width": 97,
+      "height": 97,
+      "surat": 20,
+      "ayat": 71
+    },
+    {
+      "id": 8,
+      "x": 846,
+      "y": 1334,
+      "width": 97,
+      "height": 97,
+      "surat": 20,
+      "ayat": 72
+    },
+    {
+      "id": 9,
+      "x": 436,
+      "y": 1464,
+      "width": 97,
+      "height": 97,
+      "surat": 20,
+      "ayat": 73
+    },
+    {
+      "id": 10,
+      "x": 388,
+      "y": 1598,
+      "width": 97,
+      "height": 97,
+      "surat": 20,
+      "ayat": 74
+    },
+    {
+      "id": 11,
+      "x": 218,
+      "y": 1725,
+      "width": 97,
+      "height": 97,
+      "surat": 20,
+      "ayat": 75
+    },
+    {
+      "id": 12,
+      "x": -6,
+      "y": 1849,
+      "width": 97,
+      "height": 97,
+      "surat": 20,
+      "ayat": 76
+    }
+  ]
+}
